@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Service Request - Manlham Tech Support</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <style>
+        .edit-container {
+            max-width: 700px;
+            margin: 30px auto;
+            padding: 25px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        .edit-container h1 {
+            color: #800020;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .edit-container label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        .edit-container input,
+        .edit-container select,
+        .edit-container textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        .edit-container textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .edit-container button {
+            background: #800020;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        .edit-container button:hover {
+            background: #600018;
+        }
+
+        .cancel-link {
+            display: inline-block;
+            margin-left: 10px;
+            color: #800020;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="edit-container">
+
+    <h1>Edit Customer Request</h1>
+
+    <form method="POST">
+
+        <label>Full Name *</label>
+        <input type="text"
+               name="full_name"
+               value="{{ request_item['full_name'] }}"
+               required>
+
+        <label>Phone Number *</label>
+        <input type="text"
+               name="phone"
+               value="{{ request_item['phone'] }}"
+               required>
+
+        <label>Email</label>
+        <input type="email"
+               name="email"
+               value="{{ request_item['email'] or '' }}">
+
+        <label>Location *</label>
+        <input type="text"
+               name="location"
+               value="{{ request_item['location'] }}"
+               required>
+
+        <label>Service Requested *</label>
+        <input type="text"
+               name="service"
+               value="{{ request_item['service'] }}"
+               required>
+
+        <label>Description *</label>
+        <textarea name="description"
+                  required>{{ request_item['description'] }}</textarea>
+
+        <button type="submit">Save Changes</button>
+
+        <a href="{{ url_for('view_request', request_id=request_item['id']) }}"
+           class="cancel-link">
+            Cancel
+        </a>
+
+    </form>
+
+</div>
+
+</body>
+</html>

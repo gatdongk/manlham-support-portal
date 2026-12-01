@@ -1,0 +1,36 @@
+﻿# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# Database and customer records
+*.db
+*.sqlite
+*.sqlite3
+
+# Backups
+*.backup
+*.bak
+deployment-backup/
+
+# ZIP archives
+*.zip
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Pre-migration backups
+*.before-postgresql
+
+# Pre-migration backups
+*.before-postgresql

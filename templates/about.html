@@ -1,0 +1,335 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Manlham Tech Support</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f7;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #800020;
+            color: white;
+            padding: 20px;
+        }
+
+        nav {
+            max-width: 1100px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        nav h2 {
+            font-size: 22px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 15px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            background: #800020;
+            color: white;
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        .hero h1 {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 750px;
+            margin: auto;
+            font-size: 18px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section h2 {
+            color: #800020;
+            margin-bottom: 15px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+        }
+
+        .card h3 {
+            color: #800020;
+            margin-bottom: 10px;
+        }
+
+        .cta {
+            background: #800020;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            border-radius: 10px;
+        }
+
+        .cta h2 {
+            margin-bottom: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: white;
+            color: #800020;
+            padding: 12px 24px;
+            margin-top: 20px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav a {
+                margin: 5px;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <h2>Manlham Tech Support</h2>
+
+        <div>
+            <a href="/">Home</a>
+            <a href="/request">Request Service</a>
+            <a href="/about">About</a>
+            <a href="/login">Admin</a>
+        </div>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>About Manlham Tech Support</h1>
+
+    <p>
+        Your Problem Is Our Problem.
+        We are committed to providing practical, reliable
+        and accessible technology solutions.
+    </p>
+</section>
+
+<main class="container">
+
+    <section class="section">
+        <h2>Who We Are</h2>
+
+        <p>
+            Manlham Tech Support is an emerging technology service
+            initiative dedicated to helping individuals, businesses
+            and organizations solve technology challenges.
+            We focus on IT support, computer maintenance,
+            networking, software solutions and technology guidance.
+        </p>
+
+        <p>
+            We believe technology should make work easier,
+            communication better and services more efficient.
+            Our goal is to deliver dependable support and
+            practical solutions to our clients.
+        </p>
+    </section>
+
+    <section class="section cards">
+
+        <div class="card">
+            <h3>Our Mission</h3>
+
+            <p>
+                To provide reliable, affordable and accessible
+                technology support that empowers individuals,
+                businesses and organizations to use technology
+                effectively.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Our Vision</h3>
+
+            <p>
+                To become a trusted technology support provider
+                recognized for innovation, professionalism,
+                customer satisfaction and dependable service.
+            </p>
+        </div>
+
+    </section>
+
+    <section class="section">
+        <h2>Our Services</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>IT Support</h3>
+                <p>
+                    Troubleshooting computers, software,
+                    operating systems and common technical problems.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Networking</h3>
+                <p>
+                    Network installation, Wi-Fi configuration,
+                    router setup and connectivity troubleshooting.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Software Development</h3>
+                <p>
+                    Developing websites, business applications
+                    and digital solutions for different needs.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Computer Maintenance</h3>
+                <p>
+                    Computer servicing, maintenance,
+                    installation and performance optimization.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>CCTV Solutions</h3>
+                <p>
+                    CCTV installation support, configuration
+                    and referrals for security system solutions.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>IT Training</h3>
+                <p>
+                    Practical computer skills, digital literacy
+                    and basic technology training.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Why Choose Us?</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Reliable Support</h3>
+                <p>
+                    We are committed to finding practical solutions
+                    to our clients' technical challenges.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Affordable Solutions</h3>
+                <p>
+                    We aim to provide accessible services
+                    that meet different client needs.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Customer Focus</h3>
+                <p>
+                    We listen, understand the problem
+                    and work towards effective solutions.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="cta">
+
+        <h2>Need Technology Support?</h2>
+
+        <p>
+            Let us help you solve your technical challenges.
+        </p>
+
+        <a href="/request" class="btn">
+            Submit a Service Request
+        </a>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>Manlham Tech Support</p>
+    <p>Your Problem Is Our Problem.</p>
+    <p>&copy; 2026 Manlham Tech Support. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
+

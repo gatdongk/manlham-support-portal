@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request Details | Manlham Tech Support</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        .header {
+            background: #800020;
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+
+        .header p {
+            margin-bottom: 0;
+        }
+
+        .detail {
+            padding: 15px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .detail strong {
+            display: block;
+            color: #800020;
+            margin-bottom: 8px;
+        }
+
+        .detail span {
+            color: #333;
+        }
+
+        .description {
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 6px;
+            line-height: 1.6;
+            white-space: pre-wrap;
+            overflow-wrap: break-word;
+        }
+
+        .status {
+            display: inline-block;
+            background: #eee;
+            padding: 8px 14px;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 25px;
+        }
+
+        .buttons a {
+            text-decoration: none;
+            padding: 12px 18px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .back {
+            background: #800020;
+            color: white;
+        }
+
+        .home {
+            background: #eee;
+            color: #333;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            .container {
+                margin: 10px auto;
+                padding: 15px;
+            }
+
+            .header h1 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>Manlham Tech Support</h1>
+        <p>Your Problem Is Our Problem</p>
+    </div>
+
+    <h2>Request #{{ request_item["id"] }}</h2>
+
+    <div class="detail">
+        <strong>Full Name</strong>
+        <span>{{ request_item["full_name"] }}</span>
+    </div>
+
+    <div class="detail">
+        <strong>Phone Number</strong>
+        <span>{{ request_item["phone"] }}</span>
+    </div>
+
+    <div class="detail">
+        <strong>Email Address</strong>
+        <span>{{ request_item["email"] or "Not provided" }}</span>
+    </div>
+
+    <div class="detail">
+        <strong>Location</strong>
+        <span>{{ request_item["location"] }}</span>
+    </div>
+
+    <div class="detail">
+        <strong>Requested Service</strong>
+        <span>{{ request_item["service"] }}</span>
+    </div>
+
+    <div class="detail">
+        <strong>Problem Description</strong>
+        <div class="description">{{ request_item["description"] }}</div>
+    </div>
+
+    <div class="detail">
+        <strong>Submission Date</strong>
+        <span>{{ request_item["created_at"] }}</span>
+    </div>
+
+    <div class="detail">
+        <strong>Current Status</strong>
+        <span class="status">{{ request_item["status"] }}</span>
+    </div>
+
+    <div class="buttons">
+        <a href="{{ url_for('admin_dashboard') }}" class="back">
+            Back to Dashboard
+        </a>
+
+        <a href="{{ url_for('home') }}" class="home">
+            Home
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>
