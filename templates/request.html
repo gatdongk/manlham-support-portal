@@ -38,6 +38,7 @@
             </p>
 
             <form class="support-form" method="POST">
+                <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
 
                 <label>Full Name</label>
                 <input type="text" name="full_name"

@@ -75,6 +75,7 @@
     <h1>Edit Customer Request</h1>
 
     <form method="POST">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
 
         <label>Full Name *</label>
         <input type="text"

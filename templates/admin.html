@@ -83,6 +83,7 @@
             <a href="/request">New Request</a>
 
             <form action="{{ url_for('logout') }}" method="POST">
+                <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
                 <button type="submit" class="logout-button">
                     Logout
                 </button>
@@ -399,6 +400,7 @@
                             <form class="status-form"
                                   action="{{ url_for('admin_update_status', request_id=item.id) }}"
                                   method="POST">
+                                <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
 
                                 <select name="status" required>
                                     <option value="Pending"
@@ -423,6 +425,7 @@
       method="POST"
       onsubmit="return confirm('Are you sure you want to permanently delete this request?');"
       style="margin-top:10px;">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
 
     <button type="submit"
             style="background:#dc3545;color:white;padding:8px 12px;border:none;border-radius:5px;cursor:pointer;">

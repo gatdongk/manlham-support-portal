@@ -34,3 +34,15 @@ deployment-backup/
 
 # Pre-migration backups
 *.before-postgresql
+
+# Database credentials
+neon_connection.txt
+neon_connection.text
+
+# Temporary verification files
+check_production.py
+verify_database.py
+get_all_requests_temp.txt
+
+# Development backups
+*.before-*

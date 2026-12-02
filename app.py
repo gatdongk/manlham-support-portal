@@ -6,7 +6,8 @@ from flask import (
 from io import BytesIO
 import sqlite3
 import json
-
+import os
+from flask_wtf.csrf import CSRFProtect
 from datetime import datetime
 from xml.sax.saxutils import escape
 
@@ -46,8 +47,9 @@ from config import SECRET_KEY
 app = Flask(__name__)
 app.secret_key = SECRET_KEY
 
-app.config["SESSION_COOKIE_HTTPONLY"] = True
-app.config["SESSION_COOKIE_SAMESITE"] = "Lax"
+app.config.update(SESSION_COOKIE_HTTPONLY=True, SESSION_COOKIE_SAMESITE="Lax", SESSION_COOKIE_SECURE=os.environ.get("RENDER") == "true", WTF_CSRF_TIME_LIMIT=3600)
+csrf = CSRFProtect(app)
+
 
 create_table()
 create_admin_table()

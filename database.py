@@ -1,4 +1,4 @@
-﻿import os
+import os
 import sqlite3
 
 import psycopg
@@ -107,6 +107,14 @@ def get_all_requests():
     """).fetchall()
 
     connection.close()
+
+    if USE_POSTGRES:
+        for item in requests:
+            if item["created_at"] is not None:
+                item["created_at"] = item["created_at"].isoformat(
+                    sep=" ",
+                    timespec="seconds"
+                )
 
     return requests
 
